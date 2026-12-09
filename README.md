@@ -22,9 +22,10 @@ This guide sets up Apps2Samsung, Vetro, TV-Store, Nuvio and APL Launcher on a Sa
 ### 2. Install Vetro and TV-Store
 
 1. In Apps2Samsung's catalog, find **Vetro** under Tools and install it. Confirm the root warning after reviewing it. Open Vetro once on the TV.
-2. While **Host PC IP** still points to the computer, install **TV-Store** from the Apps2Samsung catalog and open it on the TV. In the TV's **Toolbox** in Apps2Samsung, select **Arm TV-Store** to transfer the signing profiles to the TV; the TV-Store screen should turn green. This needs Apps2Samsung 3.0 or newer.
-3. On the TV, open Apps and enter `12345` again. Keep Developer Mode enabled, change **Host PC IP** to `127.0.0.1`, and fully restart the TV. This lets Vetro and TV-Store connect to the TV itself.
-4. Wait for startup, then open the address shown by Vetro on the TV in a browser on the same network (normally `http://<TV-IP>:8099`). Confirm **Root agent: connected**. If it is not connected, allow startup time and consult [Vetro troubleshooting](https://github.com/andrearicci93/vetro/blob/main/app/docs/INSTALLATION.md#if-the-dashboard-says-the-root-agent-is-not-connected).
+2. While **Host PC IP** still points to the computer, install **TV-Store** from the Apps2Samsung catalog and open it on the TV.
+3. **Required: arm TV-Store before changing Host PC IP.** In Apps2Samsung 3.0 or newer, select the TV, open its **Toolbox**, and choose **Arm TV-Store**. This transfers the computer's signing profiles to the TV; wait for the TV-Store screen to turn green. Without arming, TV-Store cannot sign and install or update apps on its own.
+4. On the TV, open Apps and enter `12345` again. Keep Developer Mode enabled, change **Host PC IP** to `127.0.0.1`, and fully restart the TV. This lets Vetro and TV-Store connect to the TV itself.
+5. Wait for startup, then open the address shown by Vetro on the TV in a browser on the same network (normally `http://<TV-IP>:8099`). Confirm **Root agent: connected**. If it is not connected, allow startup time and consult [Vetro troubleshooting](https://github.com/andrearicci93/vetro/blob/main/app/docs/INSTALLATION.md#if-the-dashboard-says-the-root-agent-is-not-connected).
 
 After switching to loopback, direct PC installation no longer works. To continue using Apps2Samsung, open TV-Store on the TV and enable **Settings → Connect from Apps2Samsung**; keep TV-Store open during the install. See the [TV-Store setup guide](https://github.com/Apps2Samsung/TV-Store#setting-it-up).
 
@@ -67,9 +68,10 @@ Este guia configura Apps2Samsung, Vetro, TV-Store, Nuvio e APL Launcher em uma T
 ### 2. Instale o Vetro e a TV-Store
 
 1. No catálogo do Apps2Samsung, encontre **Vetro** em Tools e instale-o. Leia e confirme o aviso de root. Abra o Vetro uma vez na TV.
-2. Enquanto **Host PC IP** ainda aponta para o computador, instale **TV-Store** pelo catálogo do Apps2Samsung e abra-a na TV. Na **Toolbox** da TV no Apps2Samsung, selecione **Arm TV-Store** para transferir os perfis de assinatura à TV; a tela da TV-Store deve ficar verde. É necessário o Apps2Samsung 3.0 ou mais recente.
-3. Na TV, abra Apps e digite `12345` novamente. Mantenha o modo desenvolvedor ativo, altere **Host PC IP** para `127.0.0.1` e reinicie a TV completamente. Isso permite que Vetro e TV-Store se conectem à própria TV.
-4. Aguarde a inicialização e abra em um navegador na mesma rede o endereço exibido pelo Vetro na TV (normalmente `http://<IP-DA-TV>:8099`). Confirme **Root agent: connected**. Se não estiver conectado, aguarde e consulte a [solução de problemas do Vetro](https://github.com/andrearicci93/vetro/blob/main/app/docs/INSTALLATION.md#if-the-dashboard-says-the-root-agent-is-not-connected).
+2. Enquanto **Host PC IP** ainda aponta para o computador, instale **TV-Store** pelo catálogo do Apps2Samsung e abra-a na TV.
+3. **Obrigatório: prepare a TV-Store antes de alterar o Host PC IP.** No Apps2Samsung 3.0 ou mais recente, selecione a TV, abra sua **Toolbox** e escolha **Arm TV-Store**. Isso transfere os perfis de assinatura do computador para a TV; aguarde até a tela da TV-Store ficar verde. Sem essa preparação, a TV-Store não consegue assinar e instalar ou atualizar apps por conta própria.
+4. Na TV, abra Apps e digite `12345` novamente. Mantenha o modo desenvolvedor ativo, altere **Host PC IP** para `127.0.0.1` e reinicie a TV completamente. Isso permite que Vetro e TV-Store se conectem à própria TV.
+5. Aguarde a inicialização e abra em um navegador na mesma rede o endereço exibido pelo Vetro na TV (normalmente `http://<IP-DA-TV>:8099`). Confirme **Root agent: connected**. Se não estiver conectado, aguarde e consulte a [solução de problemas do Vetro](https://github.com/andrearicci93/vetro/blob/main/app/docs/INSTALLATION.md#if-the-dashboard-says-the-root-agent-is-not-connected).
 
 Após mudar para loopback, a instalação direta pelo computador deixa de funcionar. Para continuar usando o Apps2Samsung, abra a TV-Store na TV e ative **Settings → Connect from Apps2Samsung**; mantenha a TV-Store aberta durante a instalação. Consulte o [guia de configuração da TV-Store](https://github.com/Apps2Samsung/TV-Store#setting-it-up).
 
